@@ -6,3 +6,4 @@
 * Wird das Guthaben zur Spielzeit generiert?
 Kurze Begründung: Angenommen Spieler X steigt im Flop aus und hat $200 im Pot. Im River wurde ein Side Pot eröffnet, sodass der Main Pot 400$ als Value hat. Werden die 200$ Differenz, die Spieler X hat, durch Andere aufgefüllt oder nicht?
 * 2 Spieler aktiv, einer geht All In, was passiert? Showdown mit offenen Karten?
+* Was passiert wenn in Setzrunde X jemand All-In geht und in Setzrunde X+1 ALLE folden?
