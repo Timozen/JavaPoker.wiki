@@ -3,7 +3,6 @@
 * Ante?
 * Wenn die Person weniger Geld als die Blinds hat, was passiert mit den Blinds?
 * Kommen die Blinds komplett in einen All-In-Blind-Sidepot?
-
-
 * Wird das Guthaben zur Spielzeit generiert?
 Kurze Begründung: Angenommen Spieler X steigt im Flop aus und hat $200 im Pot. Im River wurde ein Side Pot eröffnet, sodass der Main Pot 400$ als Value hat. Werden die 200$ Differenz, die Spieler X hat, durch Andere aufgefüllt oder nicht?
+* 2 Spieler aktiv, einer geht All In, was passiert? Showdown mit offenen Karten?
