@@ -9,3 +9,4 @@ Kurze Begründung: Angenommen Spieler X steigt im Flop aus und hat $200 im Pot. 
 * Was passiert wenn in Setzrunde X jemand All-In geht und in Setzrunde X+1 ALLE folden?
 * Wird Side Pot komplett gefüllt, oder nur pro Person?
 * Bei 2 Personen: Beginnt in jeder Setzrunde der Dealer?
+* Wenn es mehr Gewinner gibt und pot % winners != 0 ?
