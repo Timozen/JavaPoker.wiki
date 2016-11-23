@@ -1,0 +1,1 @@
+* Darf auch für die Kommunikation ServerSocket verwendet werden?
